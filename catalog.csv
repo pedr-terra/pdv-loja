@@ -1,0 +1,34 @@
+product_id,name,product_type,variation_id,variation_name,price,promotional_price,media_id
+7508153,1:1,booking_service,8391777,1:1,100.0,None,None
+7836634,Anemômetro Digital,physical,8756951,Anemômetro Digital,6000.0,None,a6e026b3-0952-4688-ac8a-5fd7561bccd2
+7836644,Caneca,physical,8756961,Caneca,3000.0,None,36324353-7950-43a0-86af-921919465d5b
+7836687,Caneta capivara,physical,8757008,Caneta capivara,950.0,None,4bad32c3-f545-43cf-a61d-278a3cec9110
+8462715,Caneta vermelha,physical,9465003,default,500.0,None,None
+7836711,Corda para celular,physical,8757034,Corda para celular,3500.0,None,27702869-5025-4f73-a602-4bd44b9b1a3a
+7836767,Cursor de Zíper,physical,8757095,Cursor de Zíper,250.0,None,None
+7836762,Envelope de Papel Panda,physical,8757090,Envelope de Papel Panda,300.0,None,3831ec98-98ca-4c41-9d6e-8138f5c3281d
+7836824,Espiral de cabo,physical,8757155,Espiral de cabo,3000.0,None,cd83ae3b-e4eb-4b8b-b332-4c0387272879
+7836693,Garrafa Térmica,physical,8757014,Garrafa Térmica,8000.0,None,cf5b8833-aead-4a43-a7c6-d19a954ddaf6
+7836811,Lâmpada LED Bolinha Decorativa G45,physical,8757142,Lâmpada LED Bolinha Decorativa G45,500.0,None,79719287-f03e-472b-ad58-1c8c0157211a
+4906915,Mouse Pad this is fine,physical,5486720,Mouse Pad this is fine,3500.0,None,6200e458-befd-4c94-9a85-8501c766b0ae
+4906829,Pin Chaos,physical,5486619,Pin Chaos,1500.0,None,fb6c5f34-0805-40a5-934d-3c3f1139130c
+4906850,Pin I'm not a robot,physical,5486642,Pin I'm not a robot,1500.0,None,4f46ef4a-3e50-416e-9469-b1e47fee02d4
+7836663,Porta-lápis Capivara,physical,8756981,Porta-lápis Capivara,3500.0,None,8ba96e3d-3453-4e8a-bef9-cbaf04717bb5
+7836745,Protetor RFID,physical,8757068,Protetor RFID,750.0,None,90637df7-4bc1-492e-a6cd-25ffc4aded53
+5431234,Skol beats,physical,6067817,Skol beats,777.0,None,53b02249-5c40-4a55-93f6-2f555f923bd5
+5067229,caneca apocalipse,physical,5666324,caneca apocalipse,4321.0,None,221f0e3e-aa18-4d62-96c8-b782413daac0
+5430883,censurador,physical,6067442,censurador,2100.0,None,7f3527df-11f1-45db-9552-ced989c603c9
+5431208,cerveja garrafa,physical,6067791,cerveja garrafa,888.0,None,190c7551-564a-4b33-8e2e-c1d1dc3d742f
+4704050,copo de chopp,physical,5256209,copo de chopp,444.0,None,9a26829e-0012-44e3-aabd-5e9adda8fce9
+4704102,copo de coca cola,physical,5256265,copo de coca cola,222.0,None,1725c370-c06f-452b-bf60-6d62721a326f
+5067005,corona zero,physical,5666067,corona zero,666.0,None,5df86df6-477f-4982-8211-de9db49d9d33
+4953547,i'm not a robot PATCH,physical,5538153,i'm not a robot PATCH,2500.0,None,42605d36-f461-41a3-aeab-b99418aa80b1
+7836805,kit carimbo tyrell,physical,8757136,kit carimbo tyrell,6000.0,None,12fbc991-fe48-48e9-a279-c5a5b259c8aa
+4704041,pedaço de pizza,physical,5256198,pedaço de pizza,333.0,None,c564ff46-defd-416f-bc1b-5e5702eb9184
+7836730,protetor de celular grande,physical,8757053,protetor de celular grande,3000.0,None,3831e460-8342-485a-9df4-e98316f9af40
+7836715,protetor de celular pequeno,physical,8757038,protetor de celular pequeno,1500.0,None,db4f1b8e-a3f1-4ae1-834f-7198065920a4
+4704217,shot de cachaça,physical,5256385,shot de cachaça,555.0,None,abfc0e91-520f-49ff-a219-329d1677c8c7
+5431225,smirnoff ice,physical,6067808,smirnoff ice,777.0,None,40223949-5b8d-43ec-9ff0-9a360d7a913d
+5066974,xeque mate,physical,5666030,xeque mate,777.0,None,203974e0-4d83-4a1c-8399-c0a39d73d7d2
+7836657,Óculos de sol,physical,8756975,Óculos de sol,2000.0,None,399aca2f-8fab-44d2-806d-0fa95b693eaa
+5432485,óculos censura,physical,6069107,óculos censura,3000.0,None,453ca363-de5b-4ac9-a5d5-2abcd8dddf96
